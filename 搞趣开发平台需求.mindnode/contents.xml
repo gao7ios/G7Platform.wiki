@@ -32,7 +32,7 @@
 				<key>location</key>
 				<string>{0, 0}</string>
 				<key>nodeID</key>
-				<string>AD2089D1-0AD8-4AF5-B01A-7D61B0D226F8</string>
+				<string>52E32417-8443-400B-9B1D-836F95F5EC82</string>
 				<key>strokeColor</key>
 				<string>{0.965, 0.965, 0.965, 1.000}</string>
 				<key>strokeStyle</key>
@@ -55,7 +55,7 @@
 						<key>location</key>
 						<string>{-144, -153}</string>
 						<key>nodeID</key>
-						<string>7E326D25-A2E2-40ED-8CD4-A90407F30B0C</string>
+						<string>9566BDD1-921D-455F-B6A6-E4346172E54B</string>
 						<key>strokeColor</key>
 						<string>{0.822, 0.084, 0.348, 1.000}</string>
 						<key>strokeStyle</key>
@@ -95,7 +95,7 @@
 						<key>location</key>
 						<string>{-144, -112}</string>
 						<key>nodeID</key>
-						<string>9D4D3CAE-FC2B-4812-A828-9F5FE0116549</string>
+						<string>20067C57-CB05-48E4-9EF8-8B36961CA9D9</string>
 						<key>strokeColor</key>
 						<string>{0.136, 0.807, 0.880, 1.000}</string>
 						<key>strokeStyle</key>
@@ -135,7 +135,7 @@
 						<key>location</key>
 						<string>{-140, -71}</string>
 						<key>nodeID</key>
-						<string>8C912982-8902-4D63-B84F-98CC2B08541C</string>
+						<string>F3CC08E5-E279-443A-B911-CDA5F848DB76</string>
 						<key>strokeColor</key>
 						<string>{1.000, 0.742, 0.041, 1.000}</string>
 						<key>strokeStyle</key>
@@ -175,7 +175,7 @@
 						<key>location</key>
 						<string>{216, -50.5}</string>
 						<key>nodeID</key>
-						<string>969A887B-681E-4613-A7A8-06FD9999DFEA</string>
+						<string>672D4C77-1D5C-455F-8CCA-765C333F18FC</string>
 						<key>strokeColor</key>
 						<string>{0.689, 0.215, 0.952, 1.000}</string>
 						<key>strokeStyle</key>
@@ -196,9 +196,9 @@
 								<key>isLeftAligned</key>
 								<false/>
 								<key>location</key>
-								<string>{432, -145}</string>
+								<string>{360, -186}</string>
 								<key>nodeID</key>
-								<string>B5D4950D-DCE6-49BF-8487-80889D8D1F1F</string>
+								<string>4D29323E-9087-4AB6-B1F6-C42D7AB5C416</string>
 								<key>strokeColor</key>
 								<string>{0.689, 0.215, 0.952, 1.000}</string>
 								<key>strokeStyle</key>
@@ -236,9 +236,9 @@
 								<key>isLeftAligned</key>
 								<false/>
 								<key>location</key>
-								<string>{432, -104}</string>
+								<string>{360, -145}</string>
 								<key>nodeID</key>
-								<string>D63E7A27-56BA-4138-896B-2B10D7BAFA3A</string>
+								<string>F1292B68-D982-4F2A-9435-6157008CCBAB</string>
 								<key>strokeColor</key>
 								<string>{0.689, 0.215, 0.952, 1.000}</string>
 								<key>strokeStyle</key>
@@ -276,9 +276,9 @@
 								<key>isLeftAligned</key>
 								<false/>
 								<key>location</key>
-								<string>{432, -63}</string>
+								<string>{360, -104}</string>
 								<key>nodeID</key>
-								<string>B239F05D-01FA-4231-94D9-37F0AB7601EB</string>
+								<string>F84A6137-C204-4DF8-B13A-D0C1868438AD</string>
 								<key>strokeColor</key>
 								<string>{0.689, 0.215, 0.952, 1.000}</string>
 								<key>strokeStyle</key>
@@ -292,16 +292,16 @@
 									<key>constrainedWidth</key>
 									<integer>300</integer>
 									<key>htmlText</key>
-									<string>&lt;p style='text-align: left; '&gt;&lt;span style='color: rgba(91, 91, 91, 1.000000); font: 18px "PingFang SC"; -cocoa-font-postscriptname: "PingFangSC-Regular"; '&gt;DSYM备份管理和工具（已实现&lt;/span&gt;&lt;span style='color: rgba(91, 91, 91, 1.000000); font: 18px "PingFang SC"; -cocoa-font-postscriptname: "PingFangSC-Regular"; '&gt;核心部分&lt;/span&gt;&lt;span style='color: rgba(91, 91, 91, 1.000000); font: 18px "PingFang SC"; -cocoa-font-postscriptname: "PingFangSC-Regular"; '&gt;）&lt;/span&gt;&lt;/p&gt;</string>
+									<string>&lt;p style='color: rgba(91, 91, 91, 1.000000); font: 18px "PingFang SC"; text-align: left; -cocoa-font-postscriptname: "PingFangSC-Regular"; '&gt;DSYM备份管理和工具（已实现核心部分）&lt;/p&gt;</string>
 									<key>shrinkToFitContent</key>
 									<integer>1</integer>
 									<key>text</key>
 									<string>{\rtf1\ansi\ansicpg936\cocoartf1404\cocoasubrtf130
 {\fonttbl\f0\fnil\fcharset134 PingFangSC-Regular;}
-{\colortbl;\red255\green255\blue255;\red91\green91\blue91;\red91\green91\blue91;}
+{\colortbl;\red255\green255\blue255;\red91\green91\blue91;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural
 
-\f0\fs36 \cf2 DSYM\'b1\'b8\'b7\'dd\'b9\'dc\'c0\'ed\'ba\'cd\'b9\'a4\'be\'df\'a3\'a8\'d2\'d1\'ca\'b5\'cf\'d6\cf3 \'ba\'cb\'d0\'c4\'b2\'bf\'b7\'d6\cf2 \'a3\'a9}</string>
+\f0\fs36 \cf2 DSYM\'b1\'b8\'b7\'dd\'b9\'dc\'c0\'ed\'ba\'cd\'b9\'a4\'be\'df\'a3\'a8\'d2\'d1\'ca\'b5\'cf\'d6\'ba\'cb\'d0\'c4\'b2\'bf\'b7\'d6\'a3\'a9}</string>
 								</dict>
 							</dict>
 							<dict>
@@ -316,9 +316,9 @@
 								<key>isLeftAligned</key>
 								<false/>
 								<key>location</key>
-								<string>{432, 3}</string>
+								<string>{360, -38}</string>
 								<key>nodeID</key>
-								<string>85F483EF-A053-47FB-8634-5A68530FC3B7</string>
+								<string>DBED1460-71D4-4A22-AD38-4DEF71CDCBD5</string>
 								<key>strokeColor</key>
 								<string>{0.689, 0.215, 0.952, 1.000}</string>
 								<key>strokeStyle</key>
@@ -356,9 +356,9 @@
 								<key>isLeftAligned</key>
 								<false/>
 								<key>location</key>
-								<string>{432, 44}</string>
+								<string>{360, 3}</string>
 								<key>nodeID</key>
-								<string>138D0B77-471D-4EA4-AACA-A01C28CD0682</string>
+								<string>BEE2C758-5E4C-439A-B142-95AD9B97D7D0</string>
 								<key>strokeColor</key>
 								<string>{0.689, 0.215, 0.952, 1.000}</string>
 								<key>strokeStyle</key>
@@ -384,13 +384,93 @@
 \f0\fs36 \cf2 \'b6\'fe\'ce\'ac\'c2\'eb\'c9\'a8\'c3\'e8\'b0\'b2\'d7\'b0\'d2\'b3\'c3\'e6}</string>
 								</dict>
 							</dict>
+							<dict>
+								<key>contentAlignment</key>
+								<integer>1</integer>
+								<key>fillColor</key>
+								<string>{1.000, 1.000, 1.000, 1.000}</string>
+								<key>isDecreasingBranchThickness</key>
+								<true/>
+								<key>isDrawingFill</key>
+								<false/>
+								<key>isLeftAligned</key>
+								<false/>
+								<key>location</key>
+								<string>{360, 44}</string>
+								<key>nodeID</key>
+								<string>64E60DA4-8756-48FA-816B-3FD9C20BC7C3</string>
+								<key>strokeColor</key>
+								<string>{0.689, 0.215, 0.952, 1.000}</string>
+								<key>strokeStyle</key>
+								<integer>0</integer>
+								<key>strokeWidth</key>
+								<real>5</real>
+								<key>subnodes</key>
+								<array/>
+								<key>title</key>
+								<dict>
+									<key>constrainedWidth</key>
+									<integer>300</integer>
+									<key>htmlText</key>
+									<string>&lt;p style='color: rgba(91, 91, 91, 1.000000); font: 18px "PingFang SC"; -cocoa-font-postscriptname: "PingFangSC-Regular"; '&gt;自动发布到AppStore&lt;/p&gt;</string>
+									<key>shrinkToFitContent</key>
+									<integer>1</integer>
+									<key>text</key>
+									<string>{\rtf1\ansi\ansicpg936\cocoartf1404\cocoasubrtf130
+{\fonttbl\f0\fnil\fcharset134 PingFangSC-Regular;}
+{\colortbl;\red255\green255\blue255;\red91\green91\blue91;}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural
+
+\f0\fs36 \cf2 \'d7\'d4\'b6\'af\'b7\'a2\'b2\'bc\'b5\'bdAppStore}</string>
+								</dict>
+							</dict>
+							<dict>
+								<key>contentAlignment</key>
+								<integer>1</integer>
+								<key>fillColor</key>
+								<string>{1.000, 1.000, 1.000, 1.000}</string>
+								<key>isDecreasingBranchThickness</key>
+								<true/>
+								<key>isDrawingFill</key>
+								<false/>
+								<key>isLeftAligned</key>
+								<false/>
+								<key>location</key>
+								<string>{360, 85}</string>
+								<key>nodeID</key>
+								<string>9988F669-FAC0-4F46-B13C-E9B4DE31697E</string>
+								<key>strokeColor</key>
+								<string>{0.689, 0.215, 0.952, 1.000}</string>
+								<key>strokeStyle</key>
+								<integer>0</integer>
+								<key>strokeWidth</key>
+								<real>5</real>
+								<key>subnodes</key>
+								<array/>
+								<key>title</key>
+								<dict>
+									<key>constrainedWidth</key>
+									<integer>300</integer>
+									<key>htmlText</key>
+									<string>&lt;p style='color: rgba(91, 91, 91, 1.000000); font: 18px "PingFang SC"; text-align: left; -cocoa-font-postscriptname: "PingFangSC-Regular"; '&gt;代码备份&lt;/p&gt;</string>
+									<key>shrinkToFitContent</key>
+									<integer>1</integer>
+									<key>text</key>
+									<string>{\rtf1\ansi\ansicpg936\cocoartf1404\cocoasubrtf130
+{\fonttbl\f0\fnil\fcharset134 PingFangSC-Regular;}
+{\colortbl;\red255\green255\blue255;\red91\green91\blue91;}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural
+
+\f0\fs36 \cf2 \'b4\'fa\'c2\'eb\'b1\'b8\'b7\'dd}</string>
+								</dict>
+							</dict>
 						</array>
 						<key>title</key>
 						<dict>
 							<key>constrainedWidth</key>
 							<integer>300</integer>
 							<key>htmlText</key>
-							<string>&lt;p style='color: rgba(91, 91, 91, 1.000000); font: 18px "PingFang SC"; text-align: left; -cocoa-font-postscriptname: "PingFangSC-Regular"; '&gt;搞趣开发平台后台&lt;/p&gt;</string>
+							<string>&lt;p style='color: rgba(91, 91, 91, 1.000000); font: 18px "PingFang SC"; text-align: left; -cocoa-font-postscriptname: "PingFangSC-Regular"; '&gt;自动发布&lt;/p&gt;</string>
 							<key>shrinkToFitContent</key>
 							<integer>1</integer>
 							<key>text</key>
@@ -399,7 +479,7 @@
 {\colortbl;\red255\green255\blue255;\red91\green91\blue91;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural
 
-\f0\fs36 \cf2 \'b8\'e3\'c8\'a4\'bf\'aa\'b7\'a2\'c6\'bd\'cc\'a8\'ba\'f3\'cc\'a8}</string>
+\f0\fs36 \cf2 \'d7\'d4\'b6\'af\'b7\'a2\'b2\'bc}</string>
 						</dict>
 					</dict>
 					<dict>
@@ -416,7 +496,7 @@
 						<key>location</key>
 						<string>{-189, 72.5}</string>
 						<key>nodeID</key>
-						<string>FEA3CBCC-F4DD-4A1F-9662-24B71581A5F2</string>
+						<string>C4731B5A-7049-46A0-9E83-288F41BA0055</string>
 						<key>strokeColor</key>
 						<string>{0.671, 0.208, 0.925, 1.000}</string>
 						<key>strokeStyle</key>
@@ -439,7 +519,7 @@
 								<key>location</key>
 								<string>{-333, -30}</string>
 								<key>nodeID</key>
-								<string>2E6A3D26-EA0B-4D00-A701-EDED7EA7B2A5</string>
+								<string>836A7646-5643-41D5-9CED-9B67CDA74C15</string>
 								<key>strokeColor</key>
 								<string>{0.689, 0.215, 0.952, 1.000}</string>
 								<key>strokeStyle</key>
@@ -479,7 +559,7 @@
 								<key>location</key>
 								<string>{-477, 11}</string>
 								<key>nodeID</key>
-								<string>E1781D9E-2FE5-4218-B889-38978A05F335</string>
+								<string>5C08523C-5D49-4EB7-A87F-0C359544BAE4</string>
 								<key>strokeColor</key>
 								<string>{0.689, 0.215, 0.952, 1.000}</string>
 								<key>strokeStyle</key>
@@ -519,7 +599,7 @@
 								<key>location</key>
 								<string>{-369, 52}</string>
 								<key>nodeID</key>
-								<string>403EBC12-2B82-4131-8AA6-7881CF319E76</string>
+								<string>21868120-819E-44CA-9118-921ED5DA14E9</string>
 								<key>strokeColor</key>
 								<string>{0.671, 0.208, 0.925, 1.000}</string>
 								<key>strokeStyle</key>
@@ -559,7 +639,7 @@
 								<key>location</key>
 								<string>{-333, 93}</string>
 								<key>nodeID</key>
-								<string>95E234A4-54F7-4245-9F19-220C22902A36</string>
+								<string>0AC0B6E7-3E0A-4257-9400-F6D9FA8ED54E</string>
 								<key>strokeColor</key>
 								<string>{0.689, 0.215, 0.952, 1.000}</string>
 								<key>strokeStyle</key>
@@ -599,7 +679,7 @@
 								<key>location</key>
 								<string>{-333, 134}</string>
 								<key>nodeID</key>
-								<string>EAB27608-4292-467F-B815-DC462F084FEC</string>
+								<string>76D84E7A-7C32-48C2-AB2E-A5D4D23E290E</string>
 								<key>strokeColor</key>
 								<string>{0.671, 0.208, 0.925, 1.000}</string>
 								<key>strokeStyle</key>
@@ -639,7 +719,7 @@
 								<key>location</key>
 								<string>{-387, 175}</string>
 								<key>nodeID</key>
-								<string>3BE183FF-E931-4F9D-AD90-6EC22EBA4CAD</string>
+								<string>9FA67144-C600-43D6-B6B4-F3A77B3008A5</string>
 								<key>strokeColor</key>
 								<string>{0.671, 0.208, 0.925, 1.000}</string>
 								<key>strokeStyle</key>
@@ -681,8 +761,8 @@
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural
 
 \f0\fs36 \cf2 iOS
-\f1 \'bf\'cd\'bb\'a7\'b6\'cb
-\f0 App}</string>
+\f1 \cf2 \'bf\'cd\'bb\'a7\'b6\'cb
+\f0 \cf2 App}</string>
 						</dict>
 					</dict>
 					<dict>
@@ -697,9 +777,9 @@
 						<key>isLeftAligned</key>
 						<false/>
 						<key>location</key>
-						<string>{216, 105.5}</string>
+						<string>{216, 146.5}</string>
 						<key>nodeID</key>
-						<string>AFACDE82-8168-477F-AFE3-B4C31598E250</string>
+						<string>3538425D-69E6-4BD8-AA69-31FA6AE05C4A</string>
 						<key>strokeColor</key>
 						<string>{0.144, 0.670, 1.000, 1.000}</string>
 						<key>strokeStyle</key>
@@ -720,9 +800,9 @@
 								<key>isLeftAligned</key>
 								<false/>
 								<key>location</key>
-								<string>{360, 85}</string>
+								<string>{360, 126}</string>
 								<key>nodeID</key>
-								<string>8D116DDB-F60C-4CD1-8E9C-B0548BC63F25</string>
+								<string>2C236AF9-0E26-4F69-B3D0-61CF113A1EE8</string>
 								<key>strokeColor</key>
 								<string>{0.144, 0.670, 1.000, 1.000}</string>
 								<key>strokeStyle</key>
@@ -760,9 +840,9 @@
 								<key>isLeftAligned</key>
 								<false/>
 								<key>location</key>
-								<string>{360, 126}</string>
+								<string>{360, 167}</string>
 								<key>nodeID</key>
-								<string>F276B5EE-7821-443F-A898-DC63359D5038</string>
+								<string>1735D2B3-35FA-4B81-B5C3-96AA272EFB40</string>
 								<key>strokeColor</key>
 								<string>{0.144, 0.670, 1.000, 1.000}</string>
 								<key>strokeStyle</key>
@@ -818,9 +898,9 @@
 						<key>isLeftAligned</key>
 						<false/>
 						<key>location</key>
-						<string>{216, 167}</string>
+						<string>{216, 208}</string>
 						<key>nodeID</key>
-						<string>70C3C2A8-22FE-454A-90FE-5502B30290A3</string>
+						<string>A6A47B0E-9E93-4EE5-958A-77AEA63A0E74</string>
 						<key>strokeColor</key>
 						<string>{0.194, 0.734, 0.282, 1.000}</string>
 						<key>strokeStyle</key>
@@ -858,7 +938,7 @@
 					<key>text</key>
 					<string>{\rtf1\ansi\ansicpg936\cocoartf1404\cocoasubrtf130
 {\fonttbl\f0\fnil\fcharset134 PingFangSC-Light;}
-{\colortbl;\red255\green255\blue255;\red22\green123\blue151;}
+{\colortbl;\red255\green255\blue255;\red21\green122\blue150;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural
 
 \f0\fs42 \cf2 \'b8\'e3\'c8\'a4\'bf\'aa\'b7\'a2\'c6\'bd\'cc\'a8}</string>
